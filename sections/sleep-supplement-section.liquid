@@ -1,0 +1,1296 @@
+{% comment %}
+  Sleep Health Supplement Section
+  Recreated from Grüns product purchase section for a sleep-health supplement brand
+{% endcomment %}
+
+<div class="section-background color-{{ section.settings.color_scheme }}"></div>
+<div class="section color-{{ section.settings.color_scheme }}">
+  <div class="sleep-supplement-section">
+  
+  <!-- 1. Announcement Bar -->
+  <section class="section announcement-bar">
+    <div class="announcement-content">
+      <p class="announcement-text">{{ section.settings.announcement_text }}</p>
+    </div>
+  </section>
+
+  <!-- 2. Social Proof Cluster -->
+  <section class="section social-proof-cluster">
+    <div class="social-proof-content">
+      <div class="star-rating">
+        <span class="rating-stars">{{ section.settings.rating_stars }}</span>
+        <span class="rating-text">{{ section.settings.rating_text }}</span>
+      </div>
+      <p class="community-text">{{ section.settings.community_text }}</p>
+    </div>
+  </section>
+
+  <!-- 3. Main Headline + Subheadline -->
+  <section class="section headline-section">
+    <div class="headline-content">
+      <h2 class="main-headline">{{ section.settings.main_headline }}</h2>
+      <p class="subheadline">{{ section.settings.subheadline }}</p>
+    </div>
+  </section>
+
+  <!-- 4. Hero Product Card Area -->
+  <section class="section hero-product-area">
+    <div class="product-card-container">
+      <div class="product-image-section">
+        <img src="{{ 'product-placeholder' | placeholder_svg_url }}" alt="Sleep Support Gummies" class="product-image">
+        
+        <!-- Product Benefits Icons -->
+        <div class="benefits-icons">
+          <div class="benefit-icon">{{ section.settings.benefit1_text }}</div>
+          <div class="benefit-icon">{{ section.settings.benefit2_text }}</div>
+          <div class="benefit-icon">{{ section.settings.benefit3_text }}</div>
+        </div>
+        
+        <!-- Overlay Offer Badge -->
+        <div class="offer-badge">{{ section.settings.offer_badge_text }}</div>
+        
+        <!-- Trust Icons -->
+        <div class="trust-icons">
+          <div class="trust-icon">{{ section.settings.trust1_text }}</div>
+          <div class="trust-icon">{{ section.settings.trust2_text }}</div>
+          <div class="trust-icon">{{ section.settings.trust3_text }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Product Customization Area -->
+  <section class="section customization-area">
+    <div class="customization-content">
+      <div class="customization-options">
+        <div class="option-group">
+          <h3>{{ section.settings.flavor_heading }}</h3>
+          <div class="flavor-options">
+            <button class="option-btn active">{{ section.settings.flavor_option1 }}</button>
+            <button class="option-btn">{{ section.settings.flavor_option2 }}</button>
+            <button class="option-btn">{{ section.settings.flavor_option3 }}</button>
+          </div>
+        </div>
+        
+        <div class="option-group">
+          <h3>{{ section.settings.sweetness_heading }}</h3>
+          <div class="sweetness-options">
+            <button class="option-btn active">{{ section.settings.sweetness_option1 }}</button>
+            <button class="option-btn">{{ section.settings.sweetness_option2 }}</button>
+          </div>
+        </div>
+        
+        <div class="option-group">
+          <h3>{{ section.settings.quantity_heading }}</h3>
+          <div class="quantity-options">
+            <button class="option-btn active">{{ section.settings.quantity_option1 }}</button>
+            <button class="option-btn">{{ section.settings.quantity_option2 }}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Subscription & Pricing Matrix -->
+  <section class="section pricing-matrix">
+    <div class="pricing-content">
+      <h3 class="pricing-header">Subscribe & Save</h3>
+      
+      <div class="pricing-tiers">
+        <div class="pricing-tier">
+          <h4>{{ section.settings.tier1_title }}</h4>
+          <p class="discount">{{ section.settings.tier1_discount }}</p>
+          <p class="price">{{ section.settings.tier1_price }}</p>
+          <button class="cta-button">{{ section.settings.cta_text }}</button>
+          <p class="cta-subtext">{{ section.settings.cta_subtext }}</p>
+        </div>
+        
+        <div class="pricing-tier best-value">
+          <h4>{{ section.settings.tier2_title }}</h4>
+          <p class="discount">{{ section.settings.tier2_discount }}</p>
+          <p class="price">{{ section.settings.tier2_price }}</p>
+          <button class="cta-button">{{ section.settings.cta_text }}</button>
+          <p class="cta-subtext">{{ section.settings.cta_subtext }}</p>
+        </div>
+      </div>
+      
+      <div class="one-time-purchase">
+        <p>{{ section.settings.one_time_purchase_text }} <span class="original-price">{{ section.settings.original_price_text }}</span> <span class="sale-price">{{ section.settings.sale_price_text }}</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Assurance Strip -->
+  <section class="section assurance-strip">
+    <div class="assurance-items">
+      <div class="assurance-item">
+        <span class="icon">📦</span>
+        <span class="text">{{ section.settings.assurance1_text }}</span>
+      </div>
+      <div class="assurance-item">
+        <span class="icon">🚚</span>
+        <span class="text">{{ section.settings.assurance2_text }}</span>
+      </div>
+      <div class="assurance-item">
+        <span class="icon">🛡️</span>
+        <span class="text">{{ section.settings.assurance3_text }}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Accordion Information Blocks -->
+  <section class="section accordion-section">
+    <div class="accordion-container">
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion1_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion1_content }}</p>
+        </div>
+      </div>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion2_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion2_content }}</p>
+        </div>
+      </div>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion3_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion3_content }}</p>
+        </div>
+      </div>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion4_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion4_content }}</p>
+        </div>
+      </div>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion5_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion5_content }}</p>
+        </div>
+      </div>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">{{ section.settings.accordion6_header }}</button>
+        <div class="accordion-content">
+          <p>{{ section.settings.accordion6_content }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Sensory / Emotional "Tastes Like" Section -->
+  <section class="section sensory-section">
+    <div class="sensory-content">
+      <h3>{{ section.settings.tastes_like_heading }}</h3>
+      <div class="taste-options">
+        <div class="taste-item">
+          <span class="taste-icon">{{ section.settings.taste1_icon }}</span>
+          <span class="taste-name">{{ section.settings.taste1_name }}</span>
+          <span class="taste-feeling">{{ section.settings.taste1_feeling }}</span>
+        </div>
+        <div class="taste-item">
+          <span class="taste-icon">{{ section.settings.taste2_icon }}</span>
+          <span class="taste-name">{{ section.settings.taste2_name }}</span>
+          <span class="taste-feeling">{{ section.settings.taste2_feeling }}</span>
+        </div>
+        <div class="taste-item">
+          <span class="taste-icon">{{ section.settings.taste3_icon }}</span>
+          <span class="taste-name">{{ section.settings.taste3_name }}</span>
+          <span class="taste-feeling">{{ section.settings.taste3_feeling }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Ingredient Benefit Clusters -->
+  <section class="section ingredients-section">
+    <div class="ingredients-content">
+      <h3>{{ section.settings.ingredients_heading }}</h3>
+      <div class="ingredient-clusters">
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient1_title }}</h4>
+          <p>{{ section.settings.ingredient1_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient2_title }}</h4>
+          <p>{{ section.settings.ingredient2_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient3_title }}</h4>
+          <p>{{ section.settings.ingredient3_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient4_title }}</h4>
+          <p>{{ section.settings.ingredient4_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient5_title }}</h4>
+          <p>{{ section.settings.ingredient5_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient6_title }}</h4>
+          <p>{{ section.settings.ingredient6_description }}</p>
+        </div>
+        <div class="ingredient-cluster">
+          <h4>{{ section.settings.ingredient7_title }}</h4>
+          <p>{{ section.settings.ingredient7_description }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div>
+</div>
+
+{% stylesheet %}
+  .sleep-supplement-section {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  
+  .sleep-supplement-section .announcement-content,
+  .sleep-supplement-section .social-proof-content,
+  .sleep-supplement-section .headline-content,
+  .sleep-supplement-section .pricing-content,
+  .sleep-supplement-section .sensory-content,
+  .sleep-supplement-section .ingredients-content,
+  .sleep-supplement-section .customization-content {
+    text-align: center;
+  }
+  
+  /* Announcement Bar */
+  .announcement-bar {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 8px 0;
+    text-align: center;
+  }
+  
+  .announcement-text {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  
+  /* Social Proof Cluster */
+  .social-proof-cluster {
+    padding: 24px 0;
+    text-align: center;
+    background-color: #f8f9fa;
+  }
+  
+  .star-rating {
+    margin-bottom: 8px;
+  }
+  
+  .rating-stars {
+    color: #ffc107;
+    font-size: 1.2rem;
+    margin-right: 8px;
+  }
+  
+  .rating-text {
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
+  .community-text {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+  }
+  
+  /* Headline Section */
+  .headline-section {
+    padding: 40px 0;
+    text-align: center;
+    background-color: white;
+  }
+  
+  .main-headline {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+  .subheadline {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  /* Hero Product Area */
+  .hero-product-area {
+    padding: 40px 0;
+    background-color: white;
+  }
+  
+  .product-card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .product-image-section {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .product-image {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+  }
+  
+  .benefits-icons {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .benefit-icon {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+  
+  .offer-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e74c3c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+  }
+  
+  .trust-icons {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .trust-icon {
+    background: rgba(236, 240, 241, 0.9);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+  
+  /* Customization Area */
+  .customization-area {
+    padding: 40px 0;
+    background-color: #f8f9fa;
+  }
+  
+  .customization-options {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .option-group {
+    margin-bottom: 24px;
+  }
+  
+  .option-group h3 {
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  
+  .flavor-options,
+  .sweetness-options,
+  .quantity-options {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .option-btn {
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 24px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .option-btn:hover {
+    border-color: #3498db;
+  }
+  
+  .option-btn.active {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+  }
+  
+  /* Pricing Matrix */
+  .pricing-matrix {
+    padding: 40px 0;
+    background-color: white;
+  }
+  
+  .pricing-header {
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  
+  .pricing-tiers {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+  
+  .pricing-tier {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    width: 280px;
+  }
+  
+  .pricing-tier.best-value {
+    border: 2px solid #e74c3c;
+    position: relative;
+  }
+  
+  .pricing-tier.best-value::before {
+    content: "BEST VALUE";
+    position: absolute;
+    top: -12px;
+    background: #e74c3c;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .pricing-tier h4 {
+    margin: 0 0 8px 0;
+  }
+  
+  .discount {
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 8px 0;
+  }
+  
+  .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 8px 0;
+  }
+  
+  .cta-button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 28px;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 16px 0;
+    width: 100%;
+  }
+  
+  .cta-button:hover {
+    background: #219653;
+  }
+  
+  .cta-subtext {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+  }
+  
+  .one-time-purchase {
+    text-align: center;
+    font-size: 1rem;
+  }
+  
+  .original-price {
+    text-decoration: line-through;
+    color: #999;
+  }
+  
+  .sale-price {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-left: 8px;
+  }
+  
+  /* Assurance Strip */
+  .assurance-strip {
+    padding: 24px 0;
+    background-color: #f8f9fa;
+  }
+  
+  .assurance-items {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  
+  .assurance-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .assurance-item .icon {
+    font-size: 1.2rem;
+  }
+  
+  .assurance-item .text {
+    font-size: 0.9rem;
+  }
+  
+  /* Accordion Section */
+  .accordion-section {
+    padding: 40px 0;
+    background-color: white;
+  }
+  
+  .accordion-container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .accordion-item {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 8px;
+  }
+  
+  .accordion-header {
+    background: none;
+    border: none;
+    padding: 16px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  
+  .accordion-content {
+    padding: 0 16px 16px;
+    display: none;
+  }
+  
+  .accordion-content p {
+    margin: 0;
+    color: #666;
+  }
+  
+  .accordion-item.active .accordion-content {
+    display: block;
+  }
+  
+  /* Sensory Section */
+  .sensory-section {
+    padding: 40px 0;
+    background-color: #f8f9fa;
+  }
+  
+  .sensory-section h3 {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  
+  .taste-options {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  
+  .taste-item {
+    text-align: center;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    width: 160px;
+  }
+  
+  .taste-icon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  .taste-feeling {
+    font-size: 0.8rem;
+    color: #666;
+    font-style: italic;
+  }
+  
+  /* Ingredients Section */
+  .ingredients-section {
+    padding: 40px 0;
+    background-color: white;
+  }
+  
+  .ingredients-section h3 {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  
+  .ingredient-clusters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .ingredient-cluster h4 {
+    margin: 0 0 8px 0;
+  }
+  
+  .ingredient-cluster p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive adjustments */
+  @media screen and (max-width: 749px) {
+    .main-headline {
+      font-size: 1.4rem;
+    }
+    
+    .subheadline {
+      font-size: 1rem;
+    }
+    
+    .pricing-tiers {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .pricing-tier {
+      width: 100%;
+      max-width: 350px;
+    }
+    
+    .assurance-items {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .taste-options {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .taste-item {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+{% endstylesheet %}
+
+{% javascript %}
+  // Accordion functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const accordionHeaders = document.querySelectorAll('.accordion-header');
+    
+    accordionHeaders.forEach(header => {
+      header.addEventListener('click', function() {
+        const item = this.parentElement;
+        item.classList.toggle('active');
+      });
+    });
+    
+    // Option button selection
+    const optionButtons = document.querySelectorAll('.option-btn');
+    
+    optionButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        // Remove active class from siblings
+        const parent = this.parentElement;
+        const siblings = parent.querySelectorAll('.option-btn');
+        siblings.forEach(sib => sib.classList.remove('active'));
+        
+        // Add active class to clicked button
+        this.classList.add('active');
+      });
+    });
+  });
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "Sleep Health Supplement Section",
+  "tag": "section",
+  "class": "sleep-supplement-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Announcement Bar"
+    },
+    {
+      "type": "text",
+      "id": "announcement_text",
+      "label": "Announcement Text",
+      "default": "🌙 Limited Time Sleep Event — 40% Off Tonight Only!"
+    },
+    {
+      "type": "header",
+      "content": "Headline Section"
+    },
+    {
+      "type": "text",
+      "id": "main_headline",
+      "label": "Main Headline",
+      "default": "Join 1M+ Dreamers Who Have Made the Switch to Smarter Sleep"
+    },
+    {
+      "type": "textarea",
+      "id": "subheadline",
+      "label": "Subheadline",
+      "default": "Clinically balanced sleep nutrients in easy, delicious gummies backed by real results and a 30-day money-back guarantee."
+    },
+    {
+      "type": "header",
+      "content": "Social Proof"
+    },
+    {
+      "type": "text",
+      "id": "rating_stars",
+      "label": "Rating Stars",
+      "default": "★★★★★"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Rating Text",
+      "default": "4.8 stars from 65,000+ happy sleepers"
+    },
+    {
+      "type": "text",
+      "id": "community_text",
+      "label": "Community Text",
+      "default": "1,000,000+ members rested better"
+    },
+    {
+      "type": "header",
+      "content": "Pricing Options"
+    },
+    {
+      "type": "text",
+      "id": "tier1_title",
+      "label": "Tier 1 Title",
+      "default": "4-Week Supply"
+    },
+    {
+      "type": "text",
+      "id": "tier1_discount",
+      "label": "Tier 1 Discount",
+      "default": "40% Off"
+    },
+    {
+      "type": "text",
+      "id": "tier1_price",
+      "label": "Tier 1 Price",
+      "default": "$47.99/mo ($1.71/day)"
+    },
+    {
+      "type": "text",
+      "id": "tier2_title",
+      "label": "Tier 2 Title",
+      "default": "12-Week Supply — Best Value"
+    },
+    {
+      "type": "text",
+      "id": "tier2_discount",
+      "label": "Tier 2 Discount",
+      "default": "47% Off"
+    },
+    {
+      "type": "text",
+      "id": "tier2_price",
+      "label": "Tier 2 Price",
+      "default": "$44.79/mo ($1.60/day)"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "CTA Text",
+      "default": "Start Now"
+    },
+    {
+      "type": "header",
+      "content": "Assurance Strip"
+    },
+    {
+      "type": "text",
+      "id": "assurance1_text",
+      "label": "Assurance 1 Text",
+      "default": "Ships within 24h"
+    },
+    {
+      "type": "text",
+      "id": "assurance2_text",
+      "label": "Assurance 2 Text",
+      "default": "Free expedited shipping today"
+    },
+    {
+      "type": "text",
+      "id": "assurance3_text",
+      "label": "Assurance 3 Text",
+      "default": "30-Day Sleep-Better Guarantee"
+    },
+    {
+      "type": "header",
+      "content": "Product Benefits"
+    },
+    {
+      "type": "text",
+      "id": "benefit1_text",
+      "label": "Benefit 1",
+      "default": "Deep Sleep Support"
+    },
+    {
+      "type": "text",
+      "id": "benefit2_text",
+      "label": "Benefit 2",
+      "default": "Non-Habit Forming"
+    },
+    {
+      "type": "text",
+      "id": "benefit3_text",
+      "label": "Benefit 3",
+      "default": "Wake Up Refreshed"
+    },
+    {
+      "type": "text",
+      "id": "offer_badge_text",
+      "label": "Offer Badge Text",
+      "default": "Spooky Sale 40% Off"
+    },
+    {
+      "type": "text",
+      "id": "trust1_text",
+      "label": "Trust Icon 1",
+      "default": "Clinically Backed"
+    },
+    {
+      "type": "text",
+      "id": "trust2_text",
+      "label": "Trust Icon 2",
+      "default": "Vegan"
+    },
+    {
+      "type": "text",
+      "id": "trust3_text",
+      "label": "Trust Icon 3",
+      "default": "Made in USA"
+    },
+    {
+      "type": "header",
+      "content": "Customization Options"
+    },
+    {
+      "type": "text",
+      "id": "flavor_heading",
+      "label": "Flavor Heading",
+      "default": "Choose Your Flavor"
+    },
+    {
+      "type": "text",
+      "id": "flavor_option1",
+      "label": "Flavor Option 1",
+      "default": "Lavender Honey"
+    },
+    {
+      "type": "text",
+      "id": "flavor_option2",
+      "label": "Flavor Option 2",
+      "default": "Chamomile Berry"
+    },
+    {
+      "type": "text",
+      "id": "flavor_option3",
+      "label": "Flavor Option 3",
+      "default": "Sweet Vanilla"
+    },
+    {
+      "type": "text",
+      "id": "sweetness_heading",
+      "label": "Sweetness Heading",
+      "default": "Choose Your Sweetness"
+    },
+    {
+      "type": "text",
+      "id": "sweetness_option1",
+      "label": "Sweetness Option 1",
+      "default": "Low Sugar"
+    },
+    {
+      "type": "text",
+      "id": "sweetness_option2",
+      "label": "Sweetness Option 2",
+      "default": "Sugar Free"
+    },
+    {
+      "type": "text",
+      "id": "quantity_heading",
+      "label": "Quantity Heading",
+      "default": "Quantity"
+    },
+    {
+      "type": "text",
+      "id": "quantity_option1",
+      "label": "Quantity Option 1",
+      "default": "One Person"
+    },
+    {
+      "type": "text",
+      "id": "quantity_option2",
+      "label": "Quantity Option 2",
+      "default": "Two People (Save 5%)"
+    },
+    {
+      "type": "header",
+      "content": "Pricing Additional Text"
+    },
+    {
+      "type": "text",
+      "id": "cta_subtext",
+      "label": "CTA Subtext",
+      "default": "Better sleep starts tonight."
+    },
+    {
+      "type": "text",
+      "id": "one_time_purchase_text",
+      "label": "One Time Purchase Text",
+      "default": "One-Time Purchase"
+    },
+    {
+      "type": "text",
+      "id": "original_price_text",
+      "label": "Original Price Text",
+      "default": "$79.99"
+    },
+    {
+      "type": "text",
+      "id": "sale_price_text",
+      "label": "Sale Price Text",
+      "default": "$63.99"
+    },
+    {
+      "type": "header",
+      "content": "Accordion Content"
+    },
+    {
+      "type": "text",
+      "id": "accordion1_header",
+      "label": "Accordion 1 Header",
+      "default": "Why Choose Our Sleep Gummies?"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion1_content",
+      "label": "Accordion 1 Content",
+      "default": "Our sleep gummies are carefully formulated with clinically-proven ingredients to support deep, restorative sleep. Each ingredient is selected for its specific role in promoting relaxation, reducing stress, and regulating sleep cycles."
+    },
+    {
+      "type": "text",
+      "id": "accordion2_header",
+      "label": "Accordion 2 Header",
+      "default": "Ingredients & Allergies"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion2_content",
+      "label": "Accordion 2 Content",
+      "default": "Our gummies contain natural melatonin, magnesium glycinate, L-theanine, chamomile extract, and valerian root. They are vegan, gluten-free, and free from artificial colors and flavors. Consult your healthcare provider before use if you have allergies or are taking medications."
+    },
+    {
+      "type": "text",
+      "id": "accordion3_header",
+      "label": "Accordion 3 Header",
+      "default": "Low Sugar vs Sugar Free"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion3_content",
+      "label": "Accordion 3 Content",
+      "default": "Our Low Sugar option contains only 2g of natural sugar from organic cane sugar. Our Sugar Free option uses stevia and monk fruit extract for sweetness without affecting blood sugar levels. Both options deliver the same sleep-supporting benefits."
+    },
+    {
+      "type": "text",
+      "id": "accordion4_header",
+      "label": "Accordion 4 Header",
+      "default": "Science & Certifications"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion4_content",
+      "label": "Accordion 4 Content",
+      "default": "Our ingredients are backed by peer-reviewed research and third-party tested for purity. We follow Good Manufacturing Practices (GMP) and our facility is FDA registered. Each batch is tested for potency, purity, and contaminants."
+    },
+    {
+      "type": "text",
+      "id": "accordion5_header",
+      "label": "Accordion 5 Header",
+      "default": "Directions"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion5_content",
+      "label": "Accordion 5 Content",
+      "default": "Take 2 gummies 30 minutes before bedtime. For best results, use consistently as part of your evening routine. Allow up to two weeks to notice the full effects of the ingredients."
+    },
+    {
+      "type": "text",
+      "id": "accordion6_header",
+      "label": "Accordion 6 Header",
+      "default": "Benefits"
+    },
+    {
+      "type": "textarea",
+      "id": "accordion6_content",
+      "label": "Accordion 6 Content",
+      "default": "Regular use supports deeper sleep, easier sleep onset, reduced nighttime awakenings, morning refreshment, stress reduction, and improved mood upon waking. Many users report significant improvements within the first week."
+    },
+    {
+      "type": "header",
+      "content": "Tastes Like Section"
+    },
+    {
+      "type": "text",
+      "id": "tastes_like_heading",
+      "label": "Tastes Like Heading",
+      "default": "Tastes Like"
+    },
+    {
+      "type": "text",
+      "id": "taste1_icon",
+      "label": "Taste 1 Icon",
+      "default": "🍯"
+    },
+    {
+      "type": "text",
+      "id": "taste1_name",
+      "label": "Taste 1 Name",
+      "default": "Honey Lavender Calm"
+    },
+    {
+      "type": "text",
+      "id": "taste1_feeling",
+      "label": "Taste 1 Feeling",
+      "default": "Relaxation"
+    },
+    {
+      "type": "text",
+      "id": "taste2_icon",
+      "label": "Taste 2 Icon",
+      "default": "🌸"
+    },
+    {
+      "type": "text",
+      "id": "taste2_name",
+      "label": "Taste 2 Name",
+      "default": "Chamomile Dream"
+    },
+    {
+      "type": "text",
+      "id": "taste2_feeling",
+      "label": "Taste 2 Feeling",
+      "default": "Comfort"
+    },
+    {
+      "type": "text",
+      "id": "taste3_icon",
+      "label": "Taste 3 Icon",
+      "default": "🍦"
+    },
+    {
+      "type": "text",
+      "id": "taste3_name",
+      "label": "Taste 3 Name",
+      "default": "Soft Vanilla Night"
+    },
+    {
+      "type": "text",
+      "id": "taste3_feeling",
+      "label": "Taste 3 Feeling",
+      "default": "Sweetness"
+    },
+    {
+      "type": "header",
+      "content": "Ingredients Section"
+    },
+    {
+      "type": "text",
+      "id": "ingredients_heading",
+      "label": "Ingredients Heading",
+      "default": "Powerful Ingredients for Better Sleep"
+    },
+    {
+      "type": "text",
+      "id": "ingredient1_title",
+      "label": "Ingredient 1 Title",
+      "default": "Magnesium & L-Theanine"
+    },
+    {
+      "type": "text",
+      "id": "ingredient1_description",
+      "label": "Ingredient 1 Description",
+      "default": "Calm the nervous system and release muscle tension."
+    },
+    {
+      "type": "text",
+      "id": "ingredient2_title",
+      "label": "Ingredient 2 Title",
+      "default": "Melatonin & 5-HTP"
+    },
+    {
+      "type": "text",
+      "id": "ingredient2_description",
+      "label": "Ingredient 2 Description",
+      "default": "Synchronize circadian rhythm naturally."
+    },
+    {
+      "type": "text",
+      "id": "ingredient3_title",
+      "label": "Ingredient 3 Title",
+      "default": "Chamomile & Valerian Root"
+    },
+    {
+      "type": "text",
+      "id": "ingredient3_description",
+      "label": "Ingredient 3 Description",
+      "default": "Promote deep relaxation."
+    },
+    {
+      "type": "text",
+      "id": "ingredient4_title",
+      "label": "Ingredient 4 Title",
+      "default": "Ashwagandha & GABA"
+    },
+    {
+      "type": "text",
+      "id": "ingredient4_description",
+      "label": "Ingredient 4 Description",
+      "default": "Reduce stress for smoother sleep onset."
+    },
+    {
+      "type": "text",
+      "id": "ingredient5_title",
+      "label": "Ingredient 5 Title",
+      "default": "Vitamins & Minerals"
+    },
+    {
+      "type": "text",
+      "id": "ingredient5_description",
+      "label": "Ingredient 5 Description",
+      "default": "Support long-term restorative sleep."
+    },
+    {
+      "type": "text",
+      "id": "ingredient6_title",
+      "label": "Ingredient 6 Title",
+      "default": "Prebiotics"
+    },
+    {
+      "type": "text",
+      "id": "ingredient6_description",
+      "label": "Ingredient 6 Description",
+      "default": "Improve gut-brain link for sleep quality."
+    },
+    {
+      "type": "text",
+      "id": "ingredient7_title",
+      "label": "Ingredient 7 Title",
+      "default": "Antioxidants"
+    },
+    {
+      "type": "text",
+      "id": "ingredient7_description",
+      "label": "Ingredient 7 Description",
+      "default": "Repair oxidative stress during rest."
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Section top padding",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Section bottom padding",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sleep Health Supplement Section",
+      "category": "Content"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@theme"
+    },
+    {
+      "type": "@app"
+    }
+  ],
+  "class": "section-wrapper"
+}
+{% endschema %}
